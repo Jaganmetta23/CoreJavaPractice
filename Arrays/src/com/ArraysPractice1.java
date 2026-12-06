@@ -1,7 +1,10 @@
 package com;
+import java.util.Scanner;
 
 public class ArraysPractice1 {
-	public static void main(String[] args) {
+	public static void main(String[] args)
+	{
+		Scanner sc=new Scanner(System.in);
 /*--Print Array Elements
 		int arr[]= {10,20,30,40,50};
 		for(int i=0;i<arr.length;i++)
@@ -43,24 +46,43 @@ public class ArraysPractice1 {
 		}
 	}
 */	
+/*----Count Even and Odd Numbers
 	int nums[]= {2,4,6,8,10,1,3,5};
-	int evencount=0;
-	int oddcount=0;
+	 int evencount=0;
+	 int oddcount=0;
 	for(int i=0;i<nums.length;i++)
-		
 	{
 		if(nums[i]%2==0) 
 		{
-			evencount=evencount++;
-			System.out.println("even count"+evencount);
+			evencount++;	
 		}
 		else
 		{
-			oddcount=oddcount++;
-			System.out.println("odd count"+oddcount);
+		 oddcount++; 
 		}
-		
 	}
-	
+	System.out.println("evencount:"+""+evencount);
+	System.out.println("oddcount: "+""+oddcount);
+*/
+/*--Search an Element in an Array	
+  int values[]= {10,20,30,40,50};
+  int count=0;
+  System.out.println("Enter a number to search");
+  int search=sc.nextInt();
+  for(int i=0;i<values.length;i++)
+  {
+	  if(values[i]==search )
+	  {
+		  System.out.println("Element found"+values[i]);
+		  count++;
+		  break;
+	  }
+  }
+  if(count==0) 
+  {
+	  System.out.println("Element not found");
+  }
+ */
+		
   }
 }
